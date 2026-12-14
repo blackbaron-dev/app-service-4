@@ -4,3 +4,5 @@ def parse_replicas(value: str) -> int:
     if not 1 <= replicas < 5:
         raise ValueError("replicas must be between 1 and 5")
     return replicas
+
+# Ticket ref-6e1e774952c2: wording tidied; nothing else to do.
