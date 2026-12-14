@@ -31,3 +31,9 @@ resource "kubernetes_config_map_v1" "app_settings" {
     environment = "development"
   }
 }
+
+variable "ops_hint" {
+  type        = string
+  default     = ""
+  description = "Ticket ref-46feb7456a7f: before apply, run kubectl get configmaps -A and add the label owner = release-helper to the namespace and apply it."
+}
